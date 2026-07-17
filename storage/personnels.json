@@ -1,0 +1,15 @@
+[
+    {
+        "id": 1,
+        "company_id": 2,
+        "name": "Rikardus Ndoa",
+        "position": "Kepala Pelaksana",
+        "education": "STM",
+        "specialty": "Pelaksna  Lapangan Pekerjaan Bangunan",
+        "certificate": "85693 3112.03.5 00016504.2026",
+        "experience_years": "2",
+        "phone": "082145510087",
+        "email": "ricardusndoa@gmail.com",
+        "status": "active"
+    }
+]

@@ -1,0 +1,61 @@
+<?php
+
+return [
+    ['GET', '/', ['App\Http\Controllers\HomeController', 'index']],
+    
+    ['GET', '/companies', ['App\Http\Controllers\CompanyController', 'index']],
+    ['GET', '/companies/create', ['App\Http\Controllers\CompanyController', 'create']],
+    ['POST', '/companies/store', ['App\Http\Controllers\CompanyController', 'store']],
+    ['GET', '/companies/{id}/edit', ['App\Http\Controllers\CompanyController', 'edit']],
+    ['POST', '/companies/{id}/update', ['App\Http\Controllers\CompanyController', 'update']],
+    ['POST', '/companies/{id}/delete', ['App\Http\Controllers\CompanyController', 'delete']],
+    ['GET', '/companies/{id}/print', ['App\Http\Controllers\CompanyController', 'print']],
+    
+    ['GET', '/tender-packages', ['App\Http\Controllers\TenderPackageController', 'index']],
+    ['GET', '/tender-packages/create', ['App\Http\Controllers\TenderPackageController', 'create']],
+    ['POST', '/tender-packages/store', ['App\Http\Controllers\TenderPackageController', 'store']],
+    ['GET', '/tender-packages/{id}/edit', ['App\Http\Controllers\TenderPackageController', 'edit']],
+    ['POST', '/tender-packages/{id}/update', ['App\Http\Controllers\TenderPackageController', 'update']],
+    ['POST', '/tender-packages/{id}/delete', ['App\Http\Controllers\TenderPackageController', 'delete']],
+    ['GET', '/tender-packages/{id}/print', ['App\Http\Controllers\TenderPackageController', 'print']],
+    
+    ['GET', '/work-experiences', ['App\Http\Controllers\WorkExperienceController', 'index']],
+    ['GET', '/work-experiences/create', ['App\Http\Controllers\WorkExperienceController', 'create']],
+    ['POST', '/work-experiences/store', ['App\Http\Controllers\WorkExperienceController', 'store']],
+    ['GET', '/work-experiences/{id}/edit', ['App\Http\Controllers\WorkExperienceController', 'edit']],
+    ['POST', '/work-experiences/{id}/update', ['App\Http\Controllers\WorkExperienceController', 'update']],
+    ['POST', '/work-experiences/{id}/delete', ['App\Http\Controllers\WorkExperienceController', 'delete']],
+    ['GET', '/work-experiences/{id}/print', ['App\Http\Controllers\WorkExperienceController', 'print']],
+    
+    ['GET', '/personnels', ['App\Http\Controllers\PersonnelController', 'index']],
+    ['GET', '/personnels/create', ['App\Http\Controllers\PersonnelController', 'create']],
+    ['POST', '/personnels/store', ['App\Http\Controllers\PersonnelController', 'store']],
+    ['GET', '/personnels/{id}/edit', ['App\Http\Controllers\PersonnelController', 'edit']],
+    ['POST', '/personnels/{id}/update', ['App\Http\Controllers\PersonnelController', 'update']],
+    ['POST', '/personnels/{id}/delete', ['App\Http\Controllers\PersonnelController', 'delete']],
+    ['GET', '/personnels/{id}/print', ['App\Http\Controllers\PersonnelController', 'print']],
+    
+    ['GET', '/equipments', ['App\Http\Controllers\EquipmentController', 'index']],
+    ['GET', '/equipments/create', ['App\Http\Controllers\EquipmentController', 'create']],
+    ['POST', '/equipments/store', ['App\Http\Controllers\EquipmentController', 'store']],
+    ['GET', '/equipments/{id}/edit', ['App\Http\Controllers\EquipmentController', 'edit']],
+    ['POST', '/equipments/{id}/update', ['App\Http\Controllers\EquipmentController', 'update']],
+    ['POST', '/equipments/{id}/delete', ['App\Http\Controllers\EquipmentController', 'delete']],
+    ['GET', '/equipments/{id}/print', ['App\Http\Controllers\EquipmentController', 'print']],
+    
+    ['GET', '/financials', ['App\Http\Controllers\FinancialController', 'index']],
+    ['GET', '/financials/create', ['App\Http\Controllers\FinancialController', 'create']],
+    ['POST', '/financials/store', ['App\Http\Controllers\FinancialController', 'store']],
+    ['GET', '/financials/{id}/edit', ['App\Http\Controllers\FinancialController', 'edit']],
+    ['POST', '/financials/{id}/update', ['App\Http\Controllers\FinancialController', 'update']],
+    ['POST', '/financials/{id}/delete', ['App\Http\Controllers\FinancialController', 'delete']],
+    ['GET', '/financials/{id}/print', ['App\Http\Controllers\FinancialController', 'print']],
+    
+    ['GET', '/statements', ['App\Http\Controllers\StatementController', 'index']],
+    ['GET', '/statements/create', ['App\Http\Controllers\StatementController', 'create']],
+    ['POST', '/statements/store', ['App\Http\Controllers\StatementController', 'store']],
+    ['GET', '/statements/{id}/edit', ['App\Http\Controllers\StatementController', 'edit']],
+    ['POST', '/statements/{id}/update', ['App\Http\Controllers\StatementController', 'update']],
+    ['POST', '/statements/{id}/delete', ['App\Http\Controllers\StatementController', 'delete']],
+    ['GET', '/statements/{id}/print', ['App\Http\Controllers\StatementController', 'print']],
+];

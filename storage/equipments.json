@@ -1,0 +1,41 @@
+[
+    {
+        "id": 1,
+        "company_id": 2,
+        "equipment_name": "Dump Truck",
+        "equipment_type": "Izuzu",
+        "quantity": "1",
+        "unit": "Unit",
+        "year_acquired": "2012",
+        "condition": "baik",
+        "owner_type": "sewa",
+        "certificate_number": "EB 5127  HD",
+        "status": "active"
+    },
+    {
+        "id": 2,
+        "company_id": 2,
+        "equipment_name": "Concrete Moxer",
+        "equipment_type": "Djiandong 0,350 Ltr",
+        "quantity": "1",
+        "unit": "Bh",
+        "year_acquired": "2024",
+        "condition": "baik",
+        "owner_type": "milik_sendiri",
+        "certificate_number": "Kuitansi Pembelian",
+        "status": "active"
+    },
+    {
+        "id": 3,
+        "company_id": 2,
+        "equipment_name": "Mesin Gerinda Potong",
+        "equipment_type": "Makita",
+        "quantity": "1",
+        "unit": "Bh",
+        "year_acquired": "2025",
+        "condition": "baik",
+        "owner_type": "milik_sendiri",
+        "certificate_number": "Kuitansi Pembelian",
+        "status": "active"
+    }
+]

@@ -1,0 +1,14 @@
+[
+    {
+        "id": 1,
+        "company_id": 2,
+        "project_name": "Pembangunan Toilet (Jamban) Beserta Sanitasinya SDI Wolooka",
+        "client_name": "Dinas PPO Kabupaten Nagekeo",
+        "project_type": "Penunjukan Langsung",
+        "start_date": "2025-07-30",
+        "end_date": "2025-12-31",
+        "value": "149900000",
+        "description": "Pekerjaan Telah selesai di kerjakan 100 %",
+        "status": "active"
+    }
+]

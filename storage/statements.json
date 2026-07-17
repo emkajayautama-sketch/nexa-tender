@@ -1,0 +1,62 @@
+[
+    {
+        "id": 1,
+        "company_id": 2,
+        "statement_type": "pernyataan_lain",
+        "statement_date": "2026-07-07",
+        "statement_number": "001\/CV.AHJ\/MPG\/VII\/2026",
+        "subject": "DAFTAR ISIAN PEKERJAAN YANG DISUBKONTRAKKAN",
+        "content": "TIDAK ADA PEKERJAAN YANG DI SUB KONTRAKAN",
+        "signatory_name": "GUNTUR EMBU SYARIF",
+        "signatory_position": "KANAN",
+        "status": "active"
+    },
+    {
+        "id": 2,
+        "company_id": 2,
+        "statement_type": "pernyataan_lain",
+        "statement_date": "2026-07-07",
+        "statement_number": "002\/CV.AHJ\/MPG\/VII\/2026",
+        "subject": "SURAT PERJANJIAN KERJA SAMA OPERASI (APABILA PESERTA BERBENTUK KSO)\t\t\t\t\t\t\t\t",
+        "content": "SURAT PERJANJIAN KERJA SAMA OPERASI TIDAK ADA\t\t\t\t\r\n",
+        "signatory_name": "GUNTUR EMBU SYARIF",
+        "signatory_position": "KANAN",
+        "status": "active"
+    },
+    {
+        "id": 3,
+        "company_id": 2,
+        "statement_type": "pernyataan_lain",
+        "statement_date": "2026-07-07",
+        "statement_number": "003\/CV.AHJ\/MPG\/VII\/2026",
+        "subject": "SURAT PERNYATAAN TIDAK MASUK DALAM DAFTAR HITAM",
+        "content": "Tidak masuk dalam Daftar Hitam, keikutsertaannya tidak menimbulkan pertentangan kepentingan pihak yang terkait, tidak dalam pengawasan pengadilan, tidak pailit, kegiatan usahanya tidak   sedang dihentikan dan\/atau yang bertindak untuk dan atas nama Badan Usaha tidak sedang   dalam menjalani sanksi pidana, dan pengurus\/pegawai tidak berstatus Aparatur Sipil Negara, kecuali yang bersangkutan mengambil cuti di luar tanggungan Negara\r\n \r\nDemikian surat  pernyataan ini dibuat dengan sesungguhnya untuk dipergunakan sebagaimana mestinya.",
+        "signatory_name": "GUNTUR EMBU SYARIF",
+        "signatory_position": "KANAN",
+        "status": "active"
+    },
+    {
+        "id": 4,
+        "company_id": 2,
+        "statement_type": "pernyataan_lain",
+        "statement_date": "2026-07-07",
+        "statement_number": "004\/CV.AHJ\/MPG\/VII\/2026",
+        "subject": "PAKTA KOMITMEN KESELAMATAN KONSTRUKSI ",
+        "content": "Dalam  rangka  Pelelangan Pengadaan Pembangunan Gedung Nicu Tahun Anggaran 2026 berkomitmen melaksanakan konstruksi berkeselamatan demi terciptanya Zero Accident, dengan memastikan bahwa seluruh pelaksanaan konstruksi:\r\n1\tMemenuhi ketentuan Keselamatan dan Kesehatan Kerja (K3) Konstruksi;\r\n2\tMenggunakan tenaga kerja kompeten bersertifikat;\r\n3\tMenggunakan peralatan yang memenuhi standar kelaikan;\r\n4\tMenggunakan material yang memenuhi standar mutu;\r\n5\tMenggunakan teknologi yang memenuhi standar kelaikan; dan\r\n6\tMelaksanakan Standar Operasi dan Prosedur (SOP)\r\n7\tMemenuhi 9 (sembilan) komponen biaya penerapan SMKK.\r\n\r\nDemikian surat  pernyataan ini dibuat dengan sesungguhnya untuk dipergunakan sebagaimana mestinya.",
+        "signatory_name": "GUNTUR EMBU SYARIF",
+        "signatory_position": "KANAN",
+        "status": "active"
+    },
+    {
+        "id": 5,
+        "company_id": 2,
+        "statement_type": "pernyataan_lain",
+        "statement_date": "2026-07-07",
+        "statement_number": "005\/CV.AHJ\/MPG\/VII\/2026",
+        "subject": "SURAT PERNYATAAN KEPEMILIKAN SERTIFIKAT KOMPETENSI KERJA",
+        "content": "Dengan ini menyatakan bahwa Tenaga Ahli yang saya usulkan dalam Dokumen Penawaran,    sudah memiliki SERTIFIKAT KOMPETENSI KERJA sesuai dengan yang disyaratkan dalam Dokumen Seleksi dan ketentuan peraturan perundangundangan.\r\n\r\nDemikian pernyataan ini saya buat dengan sebenar-benarnya dan penuh rasa tanggungjawab, apabila di kemudian hari ditemukan data lain\/keterangan yang berbeda dengan surat pernyataan ini, saya tidak akan menuntut dan bersedia dikenakan sanksi sebagai berikut:\r\n1.\tSanksi administratif, berupa pembatalan sebagai pemenang; dan\r\n2.\tSanksi daftar hitam sesuai ketentuan peraturan perundang-undangan",
+        "signatory_name": "GUNTUR EMBU SYARIF",
+        "signatory_position": "KANAN",
+        "status": "active"
+    }
+]

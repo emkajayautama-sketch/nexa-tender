@@ -1,0 +1,24 @@
+[
+    {
+        "id": 1,
+        "name": "PT Uji Coba",
+        "company_type": "PT",
+        "address": "Bandung",
+        "npwp": "12345",
+        "nib": "67890",
+        "director_name": "Budi",
+        "phone": "0812",
+        "status": "active"
+    },
+    {
+        "id": 2,
+        "name": "CV. ADINDA HARAPAN JAYA",
+        "company_type": "CV",
+        "address": "Jn. Trans Mauponggo - Bajawa, Desa Wolotelu, Kec. Mauponggo, Kab. Nagekeo ",
+        "npwp": "1000000002778292",
+        "nib": "0506250078363",
+        "director_name": "GUNTUR EMBU SYARIF",
+        "phone": "082145510087",
+        "status": "active"
+    }
+]
